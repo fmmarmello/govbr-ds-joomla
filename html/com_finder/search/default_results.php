@@ -10,9 +10,7 @@
 
 defined('_JEXEC') or die;
 
-use Joomla\CMS\Factory;
 use Joomla\CMS\Language\Text;
-use Joomla\CMS\Router\Route;
 use Joomla\CMS\Uri\Uri;
 
 ?>
@@ -40,7 +38,7 @@ use Joomla\CMS\Uri\Uri;
 <?php if (!empty($this->query->highlight) && $this->params->get('highlight_terms', 1)) : ?>
     <?php
         // Allow a maximum of 10 tokens to be highlighted. Otherwise the URL can get too long.
-        $this->document->getWebAssetManager()->useScript('highlight');
+        $this->getWebAssetManager()->useScript('highlight');
         $this->document->addScriptOptions(
             'highlight',
             [[

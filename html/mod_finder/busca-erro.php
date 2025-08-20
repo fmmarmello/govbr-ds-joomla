@@ -10,10 +10,8 @@
 
 defined('_JEXEC') or die;
 
-use Joomla\CMS\HTML\HTMLHelper;
 use Joomla\CMS\Language\Text;
 use Joomla\CMS\Router\Route;
-use Joomla\Module\Finder\Site\Helper\FinderHelper;
 
 // Load the smart search component language file.
 $lang = $app->getLanguage();
@@ -22,7 +20,7 @@ $lang->load('com_finder', JPATH_SITE);
 Text::script('MOD_FINDER_SEARCH_VALUE', true);
 
 /** @var Joomla\CMS\WebAsset\WebAssetManager $wa */
-$wa = $app->getDocument()->getWebAssetManager();
+$wa = $app->getWebAssetManager();
 $wa->getRegistry()->addExtensionRegistryFile('com_finder');
 
 /*
@@ -43,7 +41,7 @@ $wa->useScript('com_finder.finder');
         <div class="br-input input-button mt-n1 input-highlight">
             <label class="sr-only" for="error-search">Texto da pesquisa</label>
             <input id="error-search" type="search" name="q" placeholder="O que você procura?"/>
-            <button class="br-button crumb" type="submit" aria-label="Buscar"><i class="fas fa-search" aria-hidden="true"></i></button>
+            <button class="br-button crumb" type="submit" aria-label="Buscar"><i class="fa-solid fa-search" aria-hidden="true"></i></button>
         </div>
     </form>
 </div>

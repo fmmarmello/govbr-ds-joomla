@@ -20,7 +20,7 @@ use Joomla\Component\Banners\Site\Helper\BannerHelper;
     <div class="col">
         <div class="br-carousel" data-circular="true" data-stage="in" data-mobile-nav="">
             <div class="carousel-button">
-                <button class="br-button carousel-btn-prev terciary circle" type="button" aria-label="Anterior"><i class="fas fa-chevron-left" aria-hidden="true"></i>
+                <button class="br-button carousel-btn-prev terciary circle" type="button" aria-label="Anterior"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
                 </button>
             </div>
             <div class="carousel-stage">
@@ -119,7 +119,7 @@ use Joomla\Component\Banners\Site\Helper\BannerHelper;
                 <?php endforeach; ?>
             </div>
             <div class="carousel-button">
-                <button class="br-button carousel-btn-next terciary circle" type="button" aria-label="Próximo"><i class="fas fa-chevron-right" aria-hidden="true"></i>
+                <button class="br-button carousel-btn-next terciary circle" type="button" aria-label="Próximo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
                 </button>
             </div>
             <div class="carousel-step">

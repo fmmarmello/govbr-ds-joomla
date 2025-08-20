@@ -6,11 +6,11 @@ use Joomla\CMS\HTML\HTMLHelper;
 use Joomla\CMS\Uri\Uri;
 
 $app = Factory::getApplication();
-$wa  = $this->getWebAssetManager();
+$wa = $this->getRegistry()->get('wa');
 
 $wa->registerAndUseStyle('font-rawline', 'https://fonts.cdnfonts.com/css/rawline');
 $wa->registerAndUseStyle('dsgov-core-css', 'media/templates/site/govbr-ds/css/core.css');
-$wa->registerAndUseStyle('fontawesome-all', 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css');
+$wa->useStyle('fontawesome');
 $wa->registerAndUseStyle('dsgov-custom', 'media/templates/site/govbr-ds/css/custom.css');
 $wa->registerAndUseScript('dsgov-core-js', 'media/templates/site/govbr-ds/js/core-init.js');
 $wa->registerAndUseScript('dsgov-contrast-js', 'media/templates/site/govbr-ds/js/contrast.class.js');
@@ -79,7 +79,7 @@ $logo_footer = $this->params->get('cor_footer') ? 'media/templates/site/govbr-ds
                         <div class="header-actions">
                             <?php if ($this->countModules('menuacesso')) : ?>
                                 <div class="header-links dropdown">
-                                    <button class="br-button circle small" type="button" data-toggle="dropdown" aria-label="Abrir Acesso Rápido"><i class="fas fa-ellipsis-v" aria-hidden="true"></i></button>
+                                    <button class="br-button circle small" type="button" data-toggle="dropdown" aria-label="Abrir Acesso Rápido"><i class="fa-solid fa-ellipsis-v" aria-hidden="true"></i></button>
                                     <div class="br-list">
                                         <div class="header">
                                             <div class="title">Acesso Rápido</div>
@@ -90,21 +90,21 @@ $logo_footer = $this->params->get('cor_footer') ? 'media/templates/site/govbr-ds
                                 <span class="br-divider vertical mx-half mx-sm-1"></span>
                             <?php endif; ?>
                             <div class="header-functions dropdown">
-                                <button class="br-button circle small" type="button" data-toggle="dropdown" aria-label="Abrir Funcionalidades do Sistema"><i class="fas fa-th" aria-hidden="true"></i>
+                                <button class="br-button circle small" type="button" data-toggle="dropdown" aria-label="Abrir Funcionalidades do Sistema"><i class="fa-solid fa-th" aria-hidden="true"></i>
                                 </button>
                                 <div class="br-list">
                                     <div class="header">
                                         <div class="title">Funcionalidades do Sistema</div>
                                     </div>
                                     <div class="align-items-center br-item">
-                                        <button class="br-button circle small" type="button" aria-label="Alto contraste" onclick="window.toggleContrast()"><i class="fas fa-adjust" aria-hidden="true"></i><span class="text">Alto contraste</span>
+                                        <button class="br-button circle small" type="button" aria-label="Alto contraste" onclick="window.toggleContrast()"><i class="fa-solid fa-adjust" aria-hidden="true"></i><span class="text">Alto contraste</span>
                                         </button>
                                     </div>
                                 </div>
                             </div>
                             <?php if ($this->countModules("search")) : ?>
                                 <div class="header-search-trigger">
-                                    <button class="br-button circle" type="button" aria-label="Abrir Busca" data-toggle="search" data-target=".header-search"><i class="fas fa-search" aria-hidden="true"></i>
+                                    <button class="br-button circle" type="button" aria-label="Abrir Busca" data-toggle="search" data-target=".header-search"><i class="fa-solid fa-search" aria-hidden="true"></i>
                                     </button>
                                 </div>
                             <?php endif; ?>
@@ -113,7 +113,7 @@ $logo_footer = $this->params->get('cor_footer') ? 'media/templates/site/govbr-ds
                     <div class="header-bottom">
                         <div class="header-menu">
                             <div class="header-menu-trigger" id="header-navigation">
-                                <button class="br-button small circle" type="button" aria-label="Menu" data-toggle="menu" data-target="#main-navigation" id="navigation"><i class="fas fa-bars" aria-hidden="true"></i>
+                                <button class="br-button small circle" type="button" aria-label="Menu" data-toggle="menu" data-target="#main-navigation" id="navigation"><i class="fa-solid fa-bars" aria-hidden="true"></i>
                                 </button>
                             </div>
                             <div class="header-info">
@@ -149,7 +149,7 @@ $logo_footer = $this->params->get('cor_footer') ? 'media/templates/site/govbr-ds
                                             <?php endif; ?>
                                         </div>
                                         <div class="menu-close">
-                                            <button class="br-button circle" type="button" aria-label="Fechar o menu" data-dismiss="menu"><i class="fas fa-times" aria-hidden="true"></i></button>
+                                            <button class="br-button circle" type="button" aria-label="Fechar o menu" data-dismiss="menu"><i class="fa-solid fa-times" aria-hidden="true"></i></button>
                                         </div>
                                     </div>
                                     <nav class="menu-body">
@@ -171,16 +171,16 @@ $logo_footer = $this->params->get('cor_footer') ? 'media/templates/site/govbr-ds
                                             <div class="social-network-title">Redes Sociais</div>
                                             <div class="d-flex">
                                                 <?php if (!empty($this->params->get('redes_instagram', ''))) : ?>
-                                                <a class="br-button circle" href="<?php echo $this->params->get('redes_instagram', ''); ?>" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                                                <a class="br-button circle" href="<?php echo $this->params->get('redes_instagram', ''); ?>" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
                                                 <?php endif; ?>
                                                 <?php if (!empty($this->params->get('redes_twitter', ''))) : ?>
-                                                <a class="br-button circle" href="<?php echo $this->params->get('redes_twitter', ''); ?>" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                                                <a class="br-button circle" href="<?php echo $this->params->get('redes_twitter', ''); ?>" aria-label="Twitter"><i class="fa-brands fa-twitter" aria-hidden="true"></i></a>
                                                 <?php endif; ?>
                                                 <?php if (!empty($this->params->get('redes_facebook', ''))) : ?>
-                                                <a class="br-button circle" href="<?php echo $this->params->get('redes_facebook', ''); ?>" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                                                <a class="br-button circle" href="<?php echo $this->params->get('redes_facebook', ''); ?>" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
                                                 <?php endif; ?>
                                                 <?php if (!empty($this->params->get('redes_youtube', ''))) : ?>
-                                                <a class="br-button circle" href="<?php echo $this->params->get('redes_youtube', ''); ?>" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                                                <a class="br-button circle" href="<?php echo $this->params->get('redes_youtube', ''); ?>" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
                                                 <?php endif; ?>
                                             </div>
                                         </div>
@@ -217,7 +217,7 @@ $logo_footer = $this->params->get('cor_footer') ? 'media/templates/site/govbr-ds
                                         <div class="br-card hover">
                                             <a href="https://falabr.cgu.gov.br/publico/Manifestacao/RegistrarManifestacao.aspx?tipo=1&orgaoDestinatario=<?php echo $this->params->get('atendimentocidadao_siorg', ''); ?>">
                                                 <div class="card-content d-flex flex-column justify-content-center align-items-center">
-                                                    <i class="fas fa-bullhorn" aria-hidden="true"></i><span>Denúncia</span>
+                                                    <i class="fa-solid fa-bullhorn" aria-hidden="true"></i><span>Denúncia</span>
                                                 </div>
                                             </a>
                                         </div>
@@ -226,7 +226,7 @@ $logo_footer = $this->params->get('cor_footer') ? 'media/templates/site/govbr-ds
                                         <div class="br-card hover">
                                             <a href="https://falabr.cgu.gov.br/publico/Manifestacao/RegistrarManifestacao.aspx?tipo=5&orgaoDestinatario=<?php echo $this->params->get('atendimentocidadao_siorg', ''); ?>">
                                                 <div class="card-content d-flex flex-column justify-content-center align-items-center">
-                                                    <i class="fas fa-comments" aria-hidden="true"></i><span>Solicitação</span>
+                                                    <i class="fa-solid fa-comments" aria-hidden="true"></i><span>Solicitação</span>
                                                 </div>
                                             </a>
                                         </div>
@@ -235,7 +235,7 @@ $logo_footer = $this->params->get('cor_footer') ? 'media/templates/site/govbr-ds
                                         <div class="br-card hover">
                                             <a href="https://falabr.cgu.gov.br/publico/Manifestacao/RegistrarManifestacao.aspx?tipo=3&orgaoDestinatario=<?php echo $this->params->get('atendimentocidadao_siorg', ''); ?>">
                                                 <div class="card-content d-flex flex-column justify-content-center align-items-center">
-                                                    <i class="fas fa-thumbs-up" aria-hidden="true"></i><span>Elogio</span>
+                                                    <i class="fa-solid fa-thumbs-up" aria-hidden="true"></i><span>Elogio</span>
                                                 </div>
                                             </a>
                                         </div>
@@ -244,7 +244,7 @@ $logo_footer = $this->params->get('cor_footer') ? 'media/templates/site/govbr-ds
                                         <div class="br-card hover">
                                             <a href="https://falabr.cgu.gov.br/publico/Manifestacao/RegistrarManifestacao.aspx?tipo=2&orgaoDestinatario=<?php echo $this->params->get('atendimentocidadao_siorg', ''); ?>">
                                                 <div class="card-content d-flex flex-column justify-content-center align-items-center">
-                                                    <i class="fas fa-thumbs-down" aria-hidden="true"></i><span>Reclamação</span>
+                                                    <i class="fa-solid fa-thumbs-down" aria-hidden="true"></i><span>Reclamação</span>
                                                 </div>
                                             </a>
                                         </div>
@@ -273,16 +273,16 @@ $logo_footer = $this->params->get('cor_footer') ? 'media/templates/site/govbr-ds
                                 <div class="col social-network">
                                     <p class="text-up-01 text-extra-bold text-uppercase">Redes Sociais</p>
                                     <?php if (!empty($this->params->get('redes_instagram', ''))) : ?>
-                                        <a class="br-button circle large mr-3" href="<?php echo $this->params->get('redes_instagram', ''); ?>" aria-label="Instagram"><i aria-hidden="true" class="fab fa-instagram"></i></a>
+                                        <a class="br-button circle large mr-3" href="<?php echo $this->params->get('redes_instagram', ''); ?>" aria-label="Instagram"><i aria-hidden="true" class="fa-brands fa-instagram"></i></a>
                                     <?php endif; ?>
                                     <?php if (!empty($this->params->get('redes_twitter', ''))) : ?>
-                                        <a class="br-button circle large mr-3" href="<?php echo $this->params->get('redes_twitter', ''); ?>" aria-label="Twitter"><i aria-hidden="true" class="fab fa-twitter"></i></a>
+                                        <a class="br-button circle large mr-3" href="<?php echo $this->params->get('redes_twitter', ''); ?>" aria-label="Twitter"><i aria-hidden="true" class="fa-brands fa-twitter"></i></a>
                                     <?php endif; ?>
                                     <?php if (!empty($this->params->get('redes_facebook', ''))) : ?>
-                                        <a class="br-button circle large mr-3" href="<?php echo $this->params->get('redes_facebook', ''); ?>" aria-label="Facebook"><i aria-hidden="true" class="fab fa-facebook"></i></a>
+                                        <a class="br-button circle large mr-3" href="<?php echo $this->params->get('redes_facebook', ''); ?>" aria-label="Facebook"><i aria-hidden="true" class="fa-brands fa-facebook"></i></a>
                                     <?php endif; ?>
                                     <?php if (!empty($this->params->get('redes_youtube', ''))) : ?>
-                                        <a class="br-button circle large mr-3" href="<?php echo $this->params->get('redes_youtube', ''); ?>" aria-label="YouTube"><i aria-hidden="true" class="fab fa-youtube"></i></a>
+                                        <a class="br-button circle large mr-3" href="<?php echo $this->params->get('redes_youtube', ''); ?>" aria-label="YouTube"><i aria-hidden="true" class="fa-brands fa-youtube"></i></a>
                                     <?php endif; ?>
                                 </div>
                             <?php endif; ?>

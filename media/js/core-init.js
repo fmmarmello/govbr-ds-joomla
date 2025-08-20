@@ -5918,10 +5918,10 @@ class BRDateTimePicker {
 
       mode: this.component.getAttribute('data-mode'),
       nextArrow:
-        '<button class="br-button circle small" type="button"><i class="fas fa-chevron-right"></i></button>',
+        '<button class="br-button circle small" type="button"><i class="fa-solid fa-chevron-right"></i></button>',
       noCalendar: noCalendar,
       prevArrow:
-        '<button class="br-button circle small" type="button"><i class="fas fas fa-chevron-left"></i></button>',
+        '<button class="br-button circle small" type="button"><i class="fa-solid fa-chevron-left"></i></button>',
       time_24hr: true,
       wrap: true,
     }
@@ -9752,10 +9752,10 @@ class BRUpload {
 
       if (this._inputElement.getAttribute('multiple'))
         button.innerHTML =
-          '<i class="fas fa-upload" aria-hidden="true"></i><span>Selecione o(s) arquivo(s)</span>'
+          '<i class="fa-solid fa-upload" aria-hidden="true"></i><span>Selecione o(s) arquivo(s)</span>'
       else
         button.innerHTML =
-          '<i class="fas fa-upload" aria-hidden="true"></i><span>Selecione o arquivo</span>'
+          '<i class="fa-solid fa-upload" aria-hidden="true"></i><span>Selecione o arquivo</span>'
 
       this.component.append(this._label)
       this.component.append(this._inputElement)
@@ -9774,7 +9774,7 @@ class BRUpload {
         message.classList.add('feedback', 'warning', 'mt-1')
         message.setAttribute('role', 'alert')
         message.innerHTML =
-          '<i class="fas fa-exclamation-triangle" aria-hidden="true"></i>Upload desabilitado'
+          '<i class="fa-solid fa-exclamation-triangle" aria-hidden="true"></i>Upload desabilitado'
         this.component.after(message)
       }
 
@@ -9892,7 +9892,7 @@ class BRUpload {
    * @param {string} status - estados: danger / info / success / warning
    */
   _feedback(status, text) {
-    const icone = `<i class="fas fa-times-circle" aria-hidden="true"></i>${text}`
+    const icone = `<i class="fa-solid fa-times-circle" aria-hidden="true"></i>${text}`
     const dataStatus = `data-${status}`
     const message = document.createElement('span')
     message.classList.add('feedback', status, 'mt-1')

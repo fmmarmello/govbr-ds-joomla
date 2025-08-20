@@ -44,7 +44,7 @@ use Joomla\CMS\HTML\HTMLHelper;
 
     if ($item->menu_icon) {
         // The link has an icon
-        $linktype = '<span class="icon"><i class="fas ' . $item->menu_icon . '" aria-hidden="true"></i></span>' . $linktype;
+        $linktype = '<span class="icon"><i class="fa-solid ' . $item->menu_icon . '" aria-hidden="true"></i></span>' . $linktype;
     }
 
     if ($item->browserNav == 1) {

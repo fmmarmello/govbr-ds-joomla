@@ -21,13 +21,13 @@ switch ((string) $item->text) {
     // Check for "Prev" item
     case $item->text === Text::_('JPREV'):
         $item->text = Text::_('JPREVIOUS');
-        $icon = 'fas fa-angle-left';
+        $icon = 'fa-solid fa-angle-left';
         $aria = Text::sprintf('JLIB_HTML_GOTO_POSITION', strtolower($item->text));
         break;
 
     // Check for "Next" item
     case Text::_('JNEXT'):
-        $icon = 'fas fa-angle-right';
+        $icon = 'fa-solid fa-angle-right';
         $aria = Text::sprintf('JLIB_HTML_GOTO_POSITION', strtolower($item->text));
         break;
 

@@ -14,11 +14,11 @@ foreach ($list as $i => &$item) {
         case 'component':
             $linktype = '<span>' . $item->title . '</span>';
             if ($item->menu_icon) {
-                $linktype = '<i class="fas ' . $item->menu_icon . '" aria-hidden="true"></i>' . $linktype;
+                $linktype = '<i class="fa-solid ' . $item->menu_icon . '" aria-hidden="true"></i>' . $linktype;
             }
             break;
         default:
-            $linktype = '<span class="mr-1">' . $item->title . '</span><i class="fas fa-external-link-square-alt" aria-hidden="true"></i>';
+            $linktype = '<span class="mr-1">' . $item->title . '</span><i class="fa-solid fa-external-link-square-alt" aria-hidden="true"></i>';
             break;
     endswitch;
     

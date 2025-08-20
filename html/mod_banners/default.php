@@ -16,7 +16,7 @@ use Joomla\CMS\Router\Route;
 use Joomla\CMS\Uri\Uri;
 use Joomla\Component\Banners\Site\Helper\BannerHelper;
 
-$wa = Factory::getApplication()->getDocument()->getWebAssetManager();
+$wa = Factory::getApplication()->getWebAssetManager();
 $wa->registerAndUseStyle('swiper-css', 'https://cdnjs.cloudflare.com/ajax/libs/Swiper/3.4.2/css/swiper.min.css');
 $wa->registerAndUseScript('swiper-js', 'https://cdnjs.cloudflare.com/ajax/libs/Swiper/3.4.2/js/swiper.min.js');
 

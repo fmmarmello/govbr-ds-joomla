@@ -6,6 +6,7 @@
 	<author>Universidade Federal do Pará</author>
 	<authorEmail>marcelo.alencar@ndae.ufpa.br</authorEmail>
 	<description>Template baseado no Padrão Digital de Governo.</description>
+	<joomla.version>5.0</joomla.version>
 	<inheritable>1</inheritable>
 	<files>
 		<filename>error.php</filename>

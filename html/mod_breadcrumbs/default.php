@@ -29,7 +29,7 @@ use Joomla\CMS\WebAsset\WebAssetManager;
 			array_shift($list);
 			if (!empty($list)) : ?>
 				<li class="crumb home">
-					<a class="br-button circle" href="<?php echo Uri::root(); ?>"><span class="sr-only"><?php echo $params->get('homeText', "Página inicial"); ?></span><i class="fas fa-home"></i></a>
+					<a class="br-button circle" href="<?php echo Uri::root(); ?>"><span class="sr-only"><?php echo $params->get('homeText', "Página inicial"); ?></span><i class="fa-solid fa-home"></i></a>
 				</li>
 			<?php endif;
 		}
@@ -59,12 +59,12 @@ use Joomla\CMS\WebAsset\WebAssetManager;
 				else :
 					$breadcrumbItem = '<span>' . $item->name . '</span>';
 				endif;
-				echo '<li class="crumb"><i class="icon fas fa-chevron-right"></i>' . $breadcrumbItem . '</li>';
+				echo '<li class="crumb"><i class="icon fa-solid fa-chevron-right"></i>' . $breadcrumbItem . '</li>';
 
 			elseif ($show_last) :
 				// Render last item if required.
 				$breadcrumbItem = '<span>' . $item->name . '</span>';
-				echo '<li class="crumb" data-active="active"><i class="icon fas fa-chevron-right"></i>' . $breadcrumbItem . '</li>';
+				echo '<li class="crumb" data-active="active"><i class="icon fa-solid fa-chevron-right"></i>' . $breadcrumbItem . '</li>';
 			endif;
 		endforeach; ?>
 	</ul>
@@ -118,7 +118,7 @@ use Joomla\CMS\WebAsset\WebAssetManager;
 
     if ($itemsCounter) {
         /** @var WebAssetManager $wa */
-        $wa = $app->getDocument()->getWebAssetManager();
+        $wa = $app->getWebAssetManager();
         $wa->addInline('script', json_encode($data, JSON_UNESCAPED_UNICODE), [], ['type' => 'application/ld+json']);
     }
     ?>

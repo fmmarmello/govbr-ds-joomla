@@ -24346,7 +24346,7 @@ mark,
 .fad,
 .fal,
 .far,
-.fas {
+.fa-solid {
   --icon-size: var(--icon-size-base);
   display: inline-block;
   font-size: var(--icon-size);
@@ -24635,7 +24635,7 @@ mark,
 .br-avatar .content .fad,
 .br-avatar .content .fal,
 .br-avatar .content .far,
-.br-avatar .content .fas {
+.br-avatar .content .fa-solid {
   --icon-size: var(--avatar-icon-size);
   margin-top: 0.25em;
 }
@@ -24714,7 +24714,7 @@ mark,
 .br-avatar .letter .fad,
 .br-avatar .letter .fal,
 .br-avatar .letter .far,
-.br-avatar .letter .fas {
+.br-avatar .letter .fa-solid {
   --icon-size: var(--avatar-icon-size);
   margin-top: 0.25em;
 }
@@ -25154,7 +25154,7 @@ a.br-button {
   padding: 0;
 }
 .br-carousel .carousel-button .carousel-btn-next i.fas,
-.br-carousel .carousel-button .carousel-btn-prev i.fas {
+.br-carousel .carousel-button .carousel-btn-prev i.fa-solid {
   font-size: var(--carousel-buton-icon-size);
 }
 .br-carousel[data-stage=in] .carousel-button {
@@ -26387,7 +26387,7 @@ hr {
 .br-header .header-actions .dropdown.show .br-button.active .fad,
 .br-header .header-actions .dropdown.show .br-button.active .fal,
 .br-header .header-actions .dropdown.show .br-button.active .far,
-.br-header .header-actions .dropdown.show .br-button.active .fas {
+.br-header .header-actions .dropdown.show .br-button.active .fa-solid {
   transform: rotate(180deg);
 }
 .br-header .header-actions .dropdown.show .br-notification {
@@ -27333,7 +27333,7 @@ button.br-item:not(:disabled):active {
 .br-list .br-item .fad,
 .br-list .br-item .fal,
 .br-list .br-item .far,
-.br-list .br-item .fas {
+.br-list .br-item .fa-solid {
   text-align: center;
 }
 .br-list .br-item > .content {
@@ -27497,7 +27497,7 @@ button.br-item:not(:disabled):active {
 .br-menu .menu-body .drop-menu.active > .menu-item .support .fad,
 .br-menu .menu-body .drop-menu.active > .menu-item .support .fal,
 .br-menu .menu-body .drop-menu.active > .menu-item .support .far,
-.br-menu .menu-body .drop-menu.active > .menu-item .support .fas {
+.br-menu .menu-body .drop-menu.active > .menu-item .support .fa-solid {
   transform: rotate(180deg);
 }
 .br-menu .menu-body .drop-menu.active > ul {
@@ -27580,7 +27580,7 @@ button.br-item:not(:disabled):active {
 .br-menu .side-menu.active > .menu-item .support .fad,
 .br-menu .side-menu.active > .menu-item .support .fal,
 .br-menu .side-menu.active > .menu-item .support .far,
-.br-menu .side-menu.active > .menu-item .support .fas {
+.br-menu .side-menu.active > .menu-item .support .fa-solid {
   transform: rotate(180deg);
 }
 .br-menu .side-menu.active > ul {
@@ -27670,7 +27670,7 @@ button.br-item:not(:disabled):active {
 .br-menu.contextual.active .menu-trigger .fad,
 .br-menu.contextual.active .menu-trigger .fal,
 .br-menu.contextual.active .menu-trigger .far,
-.br-menu.contextual.active .menu-trigger .fas {
+.br-menu.contextual.active .menu-trigger .fa-solid {
   transform: rotate(180deg);
 }
 .br-menu.contextual.active .menu-container {
@@ -28332,7 +28332,7 @@ button.br-item:not(:disabled):active {
 .br-magic-button .fad,
 .br-magic-button .fal,
 .br-magic-button .far,
-.br-magic-button .fas {
+.br-magic-button .fa-solid {
   --icon-size: var(--icon-size-lg);
 }
 .br-magic-button .br-button {
@@ -28452,7 +28452,7 @@ button.br-item:not(:disabled):active {
 .feedback .fad,
 .feedback .fal,
 .feedback .far,
-.feedback .fas {
+.feedback .fa-solid {
   margin-right: var(--spacing-scale-half);
 }
 .feedback:not(.is-warning):not(.warning):not([warning]) {
@@ -30695,7 +30695,7 @@ button.br-item:not(:disabled):active {
 .br-tag.icon .fad,
 .br-tag.icon .fal,
 .br-tag.icon .far,
-.br-tag.icon .fas {
+.br-tag.icon .fa-solid {
   font-size: var(--icon-size-base);
   margin: 0 !important;
 }
@@ -31414,7 +31414,7 @@ button.br-item:not(:disabled):active {
 .br-upload .upload-button .fad,
 .br-upload .upload-button .fal,
 .br-upload .upload-button .far,
-.br-upload .upload-button .fas {
+.br-upload .upload-button .fa-solid {
   margin-right: var(--spacing-scale-base);
 }
 .br-upload .upload-list {
@@ -31976,7 +31976,7 @@ button.br-item:not(:disabled):active {
 .accordion-example .br-list .br-item .fad,
 .accordion-example .br-list .br-item .fal,
 .accordion-example .br-list .br-item .far,
-.accordion-example .br-list .br-item .fas {
+.accordion-example .br-list .br-item .fa-solid {
   text-align: center;
 }
 .accordion-example .br-list .br-item > .content {

@@ -10,10 +10,8 @@
 
 defined('_JEXEC') or die;
 
-use Joomla\CMS\HTML\HTMLHelper;
 use Joomla\CMS\Language\Text;
 use Joomla\CMS\Router\Route;
-use Joomla\Module\Finder\Site\Helper\FinderHelper;
 
 // Load the smart search component language file.
 $lang = $app->getLanguage();
@@ -22,7 +20,7 @@ $lang->load('com_finder', JPATH_SITE);
 Text::script('MOD_FINDER_SEARCH_VALUE', true);
 
 /** @var Joomla\CMS\WebAsset\WebAssetManager $wa */
-$wa = $app->getDocument()->getWebAssetManager();
+$wa = $app->getWebAssetManager();
 $wa->getRegistry()->addExtensionRegistryFile('com_finder');
 
 /*
@@ -42,8 +40,8 @@ $wa->useScript('com_finder.finder');
         <div class="br-input has-icon">
             <label for="searchbox">Texto da pesquisa</label>
             <input id="searchbox" type="text" name="q" placeholder="O que você procura?" value="<?php echo htmlspecialchars($app->input->get('q', '', 'string'), ENT_COMPAT, 'UTF-8'); ?>" />
-            <button class="br-button circle small" type="submit" aria-label="Pesquisar"><i class="fas fa-search" aria-hidden="true"></i></button>
+            <button class="br-button circle small" type="submit" aria-label="Pesquisar"><i class="fa-solid fa-search" aria-hidden="true"></i></button>
         </div>
     </form>
-        <button class="br-button circle search-close ml-1" type="button" aria-label="Fechar Busca" data-dismiss="search"><i class="fas fa-times" aria-hidden="true"></i></button>
+        <button class="br-button circle search-close ml-1" type="button" aria-label="Fechar Busca" data-dismiss="search"><i class="fa-solid fa-times" aria-hidden="true"></i></button>
 </div>

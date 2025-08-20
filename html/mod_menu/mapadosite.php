@@ -9,7 +9,7 @@ use Joomla\CMS\HTML\HTMLHelper;
                             <div class="col-2">
                                 <a class="br-item header" href="javascript:void(0)">
                                     <div class="content text-down-01 text-bold text-uppercase"><?php echo htmlspecialchars($module->title, ENT_QUOTES, 'UTF-8'); ?></div>
-                                    <div class="support"><i class="fas fa-angle-down" aria-hidden="true"></i></div>
+                                    <div class="support"><i class="fa-solid fa-angle-down" aria-hidden="true"></i></div>
                                 </a>
                                 <div class="br-list">
                                     <span class="br-divider d-md-none"></span>

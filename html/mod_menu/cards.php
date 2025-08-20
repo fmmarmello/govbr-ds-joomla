@@ -28,10 +28,10 @@ foreach ($list as $i => &$item) {
         // The link is an icon
         if ($itemParams->get('menu_text', 1)) {
             // If the link text is to be displayed, the icon is added with aria-hidden
-            $linktype = '<i class="fas ' . $item->menu_icon . '" aria-hidden="true"></i><span>' . $item->title . '</span>';
+            $linktype = '<i class="fa-solid ' . $item->menu_icon . '" aria-hidden="true"></i><span>' . $item->title . '</span>';
         } else {
             // If the icon itself is the link, it needs a visually hidden text
-            $linktype = '<i class="fas ' . $item->menu_icon . '" aria-hidden="true"></i><span class="visually-hidden">' . $item->title . '</span>';
+            $linktype = '<i class="fa-solid ' . $item->menu_icon . '" aria-hidden="true"></i><span class="visually-hidden">' . $item->title . '</span>';
         }
     } elseif ($item->menu_image) {
         // The link is an image, maybe with its own class
